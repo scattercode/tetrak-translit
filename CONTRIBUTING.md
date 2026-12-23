@@ -38,7 +38,7 @@ uv pip install -e '.[dev,apidocs]'
 ```
 
 (`python -m venv` and `pip` work too. The `apidocs` extra installs only on
-Python 3.11.5 or later; on 3.10 it is skipped and the docs will not build.) Then activate the git hooks — one of:
+Python 3.13 or later; on anything older it is skipped and the docs will not build.) Then activate the git hooks — one of:
 
 ```bash
 lefthook install                          # if you have lefthook (brew install lefthook)
